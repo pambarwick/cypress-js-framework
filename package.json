@@ -1,0 +1,14 @@
+{
+  "name": "cypress-js-framework",
+  "version": "1.0.0",
+  "description": "End-to-end test framework built with Cypress and JavaScript",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "author": "Pamela Barwick",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
